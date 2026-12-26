@@ -1,10 +1,16 @@
-# Senko Sushi
+<h1 align="center">Senko Sushi</h1>
+
+<p align="center">Spin six dishes past a pair of lacquered chopsticks. Each plate brings its own colours, garnishes and tasting notes.</p>
+
+<p align="center"><a href="https://djordje3002.github.io/SenkoSushi/"><strong>Visit the counter ↗</strong></a> &nbsp; · &nbsp; Three.js · WebGL 2 · Spring animation</p>
 
 [![Senko Sushi · Animated preview of six signature plates. Open the live menu.](preview.svg)](https://djordje3002.github.io/SenkoSushi/)
 
-**[Explore the live site](https://djordje3002.github.io/SenkoSushi/)** · [Jump to the collection](https://djordje3002.github.io/SenkoSushi/#collection) · [Browse the menu data](menu.js)
+[Jump to the collection](https://djordje3002.github.io/SenkoSushi/#collection) · [Browse the menu data](menu.js)
 
-An interactive sushi counter built for the browser. Drag a plate into view and the chopsticks lift, the garnishes scatter, and the next dish settles into place. Each plate has its own palette, ingredients and tasting notes.
+## Interrupt the carousel
+
+Drag toward **Jade Dragon** and change direction before the plate settles. The spring keeps its velocity as the target changes. Watch the same movement lift the chopsticks and scatter the garnish.
 
 ## Try it
 
@@ -67,3 +73,5 @@ Open [localhost on port 8000](http://localhost:8000). GitHub Pages serves the sa
 Food and interior artwork was generated for this concept. The wave mark, repeating pattern and presentation are original to Senko. The site includes [Three.js r188](THREE-LICENSE.txt) under the MIT license and [Manrope](MANROPE-LICENSE.txt) and [Inter](INTER-LICENSE.txt) under the SIL Open Font License.
 
 Created by [Djordje3002](https://github.com/Djordje3002).
+
+[Visit the counter ↗](https://djordje3002.github.io/SenkoSushi/) · [More interactive projects](https://github.com/Djordje3002#03--creative-development--3d)
